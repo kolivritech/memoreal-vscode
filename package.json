@@ -1,0 +1,66 @@
+{
+  "name": "memoreal-mcp",
+  "displayName": "Memoreal — AI Agent Memory & 32-Tool Code Graph",
+  "description": "Deterministic long-term memory and 32-tool polyglot AST code intelligence MCP provider for VS Code, Cursor, Windsurf, Kiro & Trae (500/500 LongMemEval in 12.9 ms, 0 LLM tokens).",
+  "version": "1.1.0",
+  "publisher": "kolivri",
+  "license": "MIT",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kolivritech/memoreal-vscode.git"
+  },
+  "homepage": "https://memoreal.kolivri.com",
+  "bugs": {
+    "url": "https://github.com/kolivritech/memoreal-vscode/issues"
+  },
+  "engines": {
+    "vscode": "^1.99.0"
+  },
+  "categories": [
+    "AI",
+    "Programming Languages",
+    "Other"
+  ],
+  "keywords": [
+    "mcp",
+    "memory",
+    "agent memory",
+    "claude",
+    "cursor",
+    "copilot",
+    "codebase graph",
+    "long-term memory",
+    "memoreal",
+    "mem0 alternative"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "scripts": {
+    "test": "node --test test/extension.test.mjs"
+  },
+  "contributes": {
+    "mcpServerDefinitionProviders": [
+      {
+        "id": "memoreal.mcpProvider",
+        "label": "Memoreal — AI Agent Memory & 32-Tool Code Graph"
+      }
+    ],
+    "commands": [
+      {
+        "command": "memoreal.setup",
+        "title": "Memoreal: Run 1-Command Setup & Browser Pairing"
+      },
+      {
+        "command": "memoreal.audit",
+        "title": "Memoreal: Audit CLAUDE.md / AGENTS.md / .cursorrules Drift"
+      },
+      {
+        "command": "memoreal.openDashboard",
+        "title": "Memoreal: Open Cloud Memory Explorer"
+      }
+    ]
+  }
+}
